@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [2974-minimum-number-game](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2974-minimum-number-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
 | [2540-minimum-common-value](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2706-buy-two-chocolates](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2706-buy-two-chocolates) |
+| [2974-minimum-number-game](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2974-minimum-number-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
 | [2706-buy-two-chocolates](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2706-buy-two-chocolates) |
+| [2974-minimum-number-game](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2974-minimum-number-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -69,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0070-climbing-stairs) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2974-minimum-number-game](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2974-minimum-number-game) |
 <!---LeetCode Topics End-->
