@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [2540-minimum-common-value](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2540-minimum-common-value) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0058-length-of-last-word) |
+| [0389-find-the-difference](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0657-robot-return-to-origin](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0657-robot-return-to-origin) |
 | [0771-jewels-and-stones](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0389-find-the-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -64,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0389-find-the-difference) |
 | [2706-buy-two-chocolates](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2706-buy-two-chocolates) |
 | [2974-minimum-number-game](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2974-minimum-number-game) |
 ## Dynamic Programming
