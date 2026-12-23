@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
+| [1313-decompress-run-length-encoded-list](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1313-decompress-run-length-encoded-list) |
 | [2540-minimum-common-value](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2706-buy-two-chocolates](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2706-buy-two-chocolates) |
 | [2974-minimum-number-game](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2974-minimum-number-game) |
