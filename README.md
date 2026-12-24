@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2351-first-letter-to-appear-twice](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2540-minimum-common-value](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2540-minimum-common-value) |
 ## String
 |  |
@@ -31,10 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [2129-capitalize-the-title](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2129-capitalize-the-title) |
+| [2351-first-letter-to-appear-twice](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Counting
 |  |
 | ------- |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/adil2133-git/leetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2351-first-letter-to-appear-twice](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Array
 |  |
 | ------- |
@@ -51,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/adil2133-git/leetCode-Solutions/tree/master/0389-find-the-difference) |
+| [2351-first-letter-to-appear-twice](https://github.com/adil2133-git/leetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
